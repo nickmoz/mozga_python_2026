@@ -31,18 +31,22 @@ class VendingMachine:
 
   def __init__(self):
     self.products = [
-      product(10, "Water Still", 0.5),
-      product(11, "Water Sparkling", 0.7),
-      product(12, "Cola", 1.6),
-      product(13, "Cola Light", 1.6),
-      product(14, "PySnickers 30g", 3.5),
-      product(15, "PyLays 55g", 3.8)
+      Product(10, "Water Still", 0.5),
+      Product(11, "Water Sparkling", 0.7),
+      Product(12, "Cola", 1.6),
+      Product(13, "Cola Light", 1.6),
+      Product(14, "PySnickers 30g", 3.5),
+      Product(15, "PyLays 55g", 3.8)
     ]
 
     self.payment = Payment()
     self.maintenance = Maintenance()
 
-  def view_products
+  def view_products(self):
+    print("===PRODUCTS===")
+
+    for product in self.products:
+      print(product.code, product.name, product.price)
 
 print("VENDING MACHINE")
 []
