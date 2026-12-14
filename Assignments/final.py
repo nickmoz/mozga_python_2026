@@ -1,9 +1,10 @@
 class Product:
 
-  def __init__(self, code, name, price):
+  def __init__(self, code, name, price, quantity):
     self.code = code
     self.name = name
     self.price = price
+    self.quantity = quantity
 
 
 class Maintenance:
@@ -12,6 +13,8 @@ class Maintenance:
     pin = input("PIN: ")
 
   if len(pin) == 4:
+    for product in products:
+      product.quantity = 10
     print("Machine successfully recharged")
   else:
     print("Invalid PIN")
@@ -20,6 +23,19 @@ class Maintenance:
 class Order:
 
 class Payment:
+
+  def cash(self, price):
+    paid = 0
+    allowed = [0.1, 0.2, 0.5, 1.0, 2.0, 5.0, 10.0]
+
+    while paid < price:
+      amount = float(input("AMOUNT OWED: ")
+
+      if amount in accepted:
+        paid = (paid + amount)
+        print("You have paid: ", paid)
+      else:
+        print("ERROR. The banknotes you have entered are not accepted by the machine.")
 
 class ViewProducts:
 
