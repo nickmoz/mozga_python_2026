@@ -43,19 +43,19 @@ class ViewProducts:
     print("===PRODUCTS===")
 
     for product in self.products:
-      print(product.code, product.name, product.price)
+      print(product.code, product.name, product.price, product.quantity)
 
 
 class VendingMachine:
 
   def __init__(self):
     self.products = [
-      Product(10, "Water Still", 0.5),
-      Product(11, "Water Sparkling", 0.7),
-      Product(12, "Cola", 1.6),
-      Product(13, "Cola Light", 1.6),
-      Product(14, "PySnickers 30g", 3.5),
-      Product(15, "PyLays 55g", 3.8)
+      Product(10, "Water Still", 0.5, 10),
+      Product(11, "Water Sparkling", 0.7, 10),
+      Product(12, "Cola", 1.6, 10),
+      Product(13, "Cola Light", 1.6, 10),
+      Product(14, "PySnickers 30g", 3.5, 10),
+      Product(15, "PyLays 55g", 3.8, 10)
     ]
 
   def menu(self):
