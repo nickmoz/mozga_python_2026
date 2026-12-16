@@ -30,10 +30,11 @@ class Order:
                 if product.quantity <= 0:
                     print("ERROR. Product is out of stock.")
                     return
+                else:
+                    product.quantity -= 1
 
-                print(f"Price: {product.price}")
+                print(f"PRICE: {product.price}")
                 Payment().cash(product.price)
-                product.quantity -= 1
                 print("ORDER COMPLETED")
                 return
 
@@ -45,10 +46,10 @@ class Payment:
         allowed = [0.1, 0.2, 0.5, 1.0, 2.0, 5.0, 10.0]
 
         while paid < price:
-            amount = float(input("PAY: "))
+            coins = float(input("Pay: "))
 
-            if amount in allowed:
-                paid += amount
+            if coins in allowed:
+                paid += coins
                 print("You have paid: ", paid)
             else:
                 print(
@@ -56,9 +57,9 @@ class Payment:
 
         if paid > price:
             change = paid - price
-            print("TAKE YOUR CHANGE: ", change)
+            print("Take your change: ", change)
 
-        print("THANK YOU")
+        print("THANK YOU!")
 
 
 class ViewProducts:
